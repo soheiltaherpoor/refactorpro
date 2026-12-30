@@ -1,0 +1,4 @@
+interface:
+  display_name: RefactorPro
+  short_description: Refactor code while preserving observable behavior
+  default_prompt: Use $refactorpro to refactor an existing code path in small reversible steps while preserving observable contracts. Respond in my language.
